@@ -22,7 +22,7 @@ Sistema de Monitoramento e Segurança Corporativo com LGPD, Threat Score e Isola
 | `sabo_guard_v7.py` | Core do sistema SOC |
 | `gera_pdf.sh` | Gera relatório PDF LGPD |
 | `painel.html` | Dashboard Web da SOC |
-| `demo.txt` | demostração demo. (Não usar em produçã.)|
+| `demo.txt` | demostração demo. (Não usar em produção.)|
 
 ## ⚡ Como Usar
 
